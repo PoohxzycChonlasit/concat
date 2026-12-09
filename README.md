@@ -1,3 +1,5 @@
+> **Fork note:** This repository is a fork of [jub0t/Concat](https://github.com/jub0t/Concat). The upstream documentation below is preserved; see the upstream repository for current releases and support.
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/concat-mark-dark.png" alt="Concat" width="100" />
 </p>
